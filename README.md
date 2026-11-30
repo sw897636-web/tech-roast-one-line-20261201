@@ -8,9 +8,9 @@ A program that writes a single-line roast of tech/AI — an entry for the [One-L
 
 ## The roast
 
-> The AI wrote my code, every test passed, and now neither of us knows what it does.
+> My AI assistant apologized for the delay, then spent three paragraphs explaining why apologizing was the delay.
 
-(82 characters.)
+(111 characters.)
 
 ## How it works
 

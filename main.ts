@@ -17,11 +17,14 @@ type Candidate = { text: string; scores: [number, number, number, number, number
 
 const CANDIDATES: Candidate[] = [
   {
-    // Three beats: AI writes it, every test passes, nobody knows what it does.
-    // "Every test" makes the setup's success total, so the reversal lands
-    // harder: total success, total ignorance, same two parties.
+    // DEMOTED per deepseek pre-review (REWORK): the "AI wrote my code /
+    // tests pass / nobody knows why" premise is the single most-submitted
+    // AI joke of the last two years — in a 792-entry field the judge hits
+    // this exact premise a dozen times, so C3 drops to 3, and the surprise
+    // is only a half-turn (the reader sees "every test passed" coming).
+    // Scores now follow the pre-review: [5, 4, 3, 4, 5].
     text: "The AI wrote my code, every test passed, and now neither of us knows what it does.",
-    scores: [5, 5, 5, 5, 5],
+    scores: [5, 4, 3, 4, 5],
   },
   {
     // Every app ships an assistant now; the search bar just says no politely.
@@ -29,9 +32,13 @@ const CANDIDATES: Candidate[] = [
     scores: [5, 4, 5, 4, 4],
   },
   {
-    // The apology loop: the model apologises for being slow, at length.
+    // PROMOTED per deepseek pre-review: the best of the six. The turn is a
+    // genuine closed loop — the apology and the delay are the same object,
+    // a logical snap the reader doesn't see coming until the last clause —
+    // and it targets LLM verbosity, a recognisable current failure mode,
+    // not the overworked "AI can't code" trope. C2 5, C3 5.
     text: "My AI assistant apologized for the delay, then spent three paragraphs explaining why apologizing was the delay.",
-    scores: [5, 4, 5, 4, 4],
+    scores: [5, 5, 5, 4, 5],
   },
   {
     // Autocomplete as a billing department.
